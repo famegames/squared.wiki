@@ -60,10 +60,10 @@ All changes will be categorized into three sections, rule, feature, and system, 
 A game will be categorized as “Alpha” until it is playable, and the code has been checked once for efficiency upgrades.
 After the “Alpha” stage a code will be categorized as “Beta” until all of its major features are implemented.
 
-0.x = Alpha (Basic functions are being programmed)
-1.x = Beta  (Game is playable but may be missing features)
-2.x = Full  (All features are programmed, working out bugs)
-3.x = Release (Game is fully programmed, ready for enhancements)
+- 0.x = Alpha (Basic functions are being programmed)
+- 1.x = Beta  (Game is playable but may be missing features)
+- 2.x = Full  (All features are programmed, working out bugs)
+- 3.x = Release (Game is fully programmed, ready for enhancements)
 
 **Programming Dictionary**
 
