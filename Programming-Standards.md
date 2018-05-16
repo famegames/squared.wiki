@@ -55,7 +55,7 @@ All brackets will end on a new line, with one indentation from the beginning sta
 
 **Versioning**
 
-All changes will be categorized into three sections, rule, feature, and system, listed in increasing difficulty to change. For any rule or small feature change the third version place will be changed. For example 1.01.1 to 1.01.2. For any large feature, or system change, the second version place will be changed. For example 1.01.1 to 1.02.0. For an even larger change the first version place will be changed.
+All changes will be categorized into three sections, rule, feature, and system, listed in increasing difficulty to change. For any rule or small feature change the third version place will be changed. For example 1.1.1 to 1.1.2. For any large feature, or system change, the second version place will be changed. For example 1.1.1 to 1.2.0. For an even larger change the first version place will be changed.
 
 A game will be categorized as “Alpha” until it is playable, and the code has been checked once for efficiency upgrades.
 After the “Alpha” stage a code will be categorized as “Beta” until all of its major features are implemented.
@@ -64,6 +64,8 @@ After the “Alpha” stage a code will be categorized as “Beta” until all o
 - 1.x = Beta  (Game is playable but may be missing features)
 - 2.x = Full  (All features are programmed, working out bugs)
 - 3.x = Release (Game is fully programmed, ready for enhancements)
+
+[Here](https://semver.org/) is additional, important notes on semantic versioning.
 
 **Programming Dictionary**
 
