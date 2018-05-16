@@ -65,7 +65,7 @@ After the “Alpha” stage a code will be categorized as “Beta” until all o
 - 2.x = Full  (All features are programmed, working out bugs)
 - 3.x = Release (Game is fully programmed, ready for enhancements)
 
-[Here](https://semver.org/) is additional, important notes on semantic versioning.
+[Here](https://semver.org/) are additional, important notes on semantic versioning.
 
 **Programming Dictionary**
 
