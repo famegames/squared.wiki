@@ -1,4 +1,4 @@
-### **CONTENTS**
+### **Contents**
 
 * Introduction	
 * Coding Standards
