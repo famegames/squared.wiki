@@ -17,6 +17,6 @@ The context should lead to a problem or new idea. Here the problem or idea must 
 
 #### Solution or next step
 After you state a problem or idea you need to close with what's next. If it's a problem, either propose a solution or ask for suggestions:
-- "This could be approached through a single button object that changes it's function depending on its position. When clicked it would move to the next corresponding menu."
+- "This could be approached through a single button object that changes it's function depending on its position. When clicked the player would move to the next corresponding menu."
 
 If you have an idea you might open it to discussion or state the next steps that need to be taken. Here is also a good place to mention people with the @ symbol who are most relevant to the issue.
