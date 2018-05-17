@@ -1,5 +1,3 @@
-# FAME GAMES OFFICE STANDARDS
-
 ### **CONTENTS**
 
 * Introduction	
