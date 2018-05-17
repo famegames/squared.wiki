@@ -14,3 +14,6 @@ Say what should happen, e.g.
 #### Actual Results
 Say what actually happens, e.g.
 - The character jumps again
+
+#### Relevant Notes
+If you know what is going wrong, share it. If you know what portion of the code is messing up, path to that (obj_character>step event)
